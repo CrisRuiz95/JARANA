@@ -286,22 +286,22 @@
     background-size: cover;
 }
 .contenido__tarjetasUno{
-    background-image: url(/img/01_Clara_La_chispa\ 1.webp);
+    background-image: url(../img/01_Clara_La_chispa\ 1.webp);
 }
 .contenido__tarjetasDos{
-    background-image: url(/img/02_Marcos_El_anfitrion\ 1.webp);
+    background-image: url(../img/02_Marcos_El_anfitrion\ 1.webp);
 }
 .contenido__tarjetasTres{
-    background-image: url(/img/03_Vera_La_dulce\ 1.webp);
+    background-image: url(../img/03_Vera_La_dulce\ 1.webp);
 }
 .contenido__tarjetasCuatro{
-    background-image: url(/img/04_Leo_El_terremoto\ 1.webp);
+    background-image: url(../img/04_Leo_El_terremoto\ 1.webp);
 }
 .contenido__tarjetasCinco{
-    background-image: url(/img/05_Luna_La_burbuja\ 1.webp);
+    background-image: url(../img/05_Luna_La_burbuja\ 1.webp);
 }
 .contenido__tarjetasSeis{
-    background-image: url(/img/06_Dani_El_fiestero\ 1.webp);
+    background-image: url(../img/06_Dani_El_fiestero\ 1.webp);
 }
 .personal .contenido-caracteristicas {
     width: 88%;

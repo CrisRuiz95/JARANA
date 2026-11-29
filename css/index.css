@@ -438,7 +438,7 @@
     box-shadow: 0 12px 25px rgba(0, 0, 0, 0.3);
 }
 .contenido__tarjetasUno{
-    background-image: url(/img/Tacos\ tropicales\ con\ salsa\ y\ lima.webp);
+    background-image: url(../img/Tacos\ tropicales\ con\ salsa\ y\ lima.webp);
 }
 .contenido-imagen{
     width: 100%;
@@ -447,10 +447,10 @@
     background-size: cover;
 }
 .contenido__tarjetasDos{
-    background-image: url(/img/Bao\ buns\ gourmet\ con\ ambiente\ tropical.webp);
+    background-image: url(../img/Bao\ buns\ gourmet\ con\ ambiente\ tropical.webp);
 }
 .contenido__tarjetasTres{
-    background-image: url(/img/Tarta\ de\ chocolate\ festiva\ con\ flores\ y\ velas.webp); 
+    background-image: url(../img/Tarta\ de\ chocolate\ festiva\ con\ flores\ y\ velas.webp); 
 }
 
 .contenido-destello img {
@@ -936,7 +936,7 @@
 }
 .globos{
     flex:1;
-    background-image: url(/img/Cielo\ de\ globos\ festivo\ y\ brillante.webp);
+    background-image: url(../img/Cielo\ de\ globos\ festivo\ y\ brillante.webp);
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;

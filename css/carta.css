@@ -188,31 +188,31 @@
     background-size: cover;
 }
 .contenido__tarjetasUno{
-    background-image: url(/img/cartaUno.webp);
+    background-image: url(../img/cartaUno.webp);
 }
 .contenido__tarjetasDos{
-    background-image: url(/img/cartaDos.webp);
+    background-image: url(../img/cartaDos.webp);
 }
 .contenido__tarjetasTres{
-    background-image: url(/img/cartaTres.webp);
+    background-image: url(../img/cartaTres.webp);
 }
 .contenido__tarjetasCuatro{
-    background-image: url(/img/cartaCuatro.webp);
+    background-image: url(../img/cartaCuatro.webp);
 }
 .contenido__tarjetasCinco{
-    background-image: url(/img/cartaCinco.webp);
+    background-image: url(../img/cartaCinco.webp);
 }
 .contenido__tarjetasSeis{
-    background-image: url(/img/cartaSeis.webp);
+    background-image: url(../img/cartaSeis.webp);
 }
 .contenido__tarjetasSiete{
-    background-image: url(/img/cartaSiete.webp);
+    background-image: url(../img/cartaSiete.webp);
 }
 .contenido__tarjetasOcho{
-    background-image: url(/img/cartaOcho.webp);
+    background-image: url(../img/cartaOcho.webp);
 }
 .contenido__tarjetasNueve{
-    background-image: url(/img/cartaNueve.webp);
+    background-image: url(../img/cartaNueve.webp);
 }
 .contenido-caracteristicas h3 {
     margin: 2rem 0 0 clamp(1.5rem, 1.5vw, 2rem);

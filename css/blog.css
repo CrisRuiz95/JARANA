@@ -124,13 +124,13 @@
     background-size: cover;
 }
 .contenido__tarjetasUno{
-    background-image: url(/img/tres-continentes.webp);
+    background-image: url(../img/tres-continentes.webp);
 }
 .contenido__tarjetasDos{
-    background-image: url(/img/cena-improvisada.webp);
+    background-image: url(../img/cena-improvisada.webp);
 }
 .contenido__tarjetasTres{
-    background-image: url(/img/tarta-compartida.webp);
+    background-image: url(../img/tarta-compartida.webp);
 }
 
 .articulos .contenido-caracteristicas {
