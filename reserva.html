@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reserva tu mesa</title>
+    <link rel="stylesheet" href="css/reserva.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/titulos-generales.css">
+    <!-- Google Fonts  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=DynaPuff:wght@400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+   <!-- ICONO GENERAL-->
+    <link rel="icon" type="image/webp" href="assets/favicon.webp">
+    <!-- ICONOS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <script defer src="js/menu.js"> </script>
+</head>
+<body>
+    <header>
+       
+        <div class="logo">
+            <a href="/index.html"><img src="img/Logotipo burbuja brillante JARANA!.webp" alt="Logo de la empresa"></a>
+        </div> 
+        
+        <button class="abrir"><i class="fa-solid fa-bars"></i></button>
+            <nav>  
+
+        <div class="nav__cabecera">
+            <span>¡Qué empiece la Jarana!</span>
+        <button class="cerrar"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+                <ul>
+                    <li><a href="index.html" class="activo">Inicio</a></li>
+                    <li><a href="carta.html">La carta</a></li>
+                    <li><a href="Jarana.html">Nuestra jarana</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </nav>
+         <a href="reserva.html" class="btn-reserva">Reserva tu mesa</a>
+    </header>
+
+
+    <main>
+        <section class="mesa">
+            <div class="mesa__contenido">
+            <div class="texto">
+                    <div class="texto__titulos">
+                    <div class="contenido__titulo--rectangulo background-rosa"></div>
+                    <h2 class="contenido__titulo--letras letras-blancas">Guárdanos un hueco</h2>
+                    </div>
+
+                    <h1 class="contenido__titulo--subtitulo letras-blancas">La fiesta empieza con una <span class="span-rosa">mesa.</span></h1> 
+                    <p class="contenido__parrafo"> Cuéntanos cuándo vienes y cuántos sois. Nosotros ponemos el mantel y las ganas.</p>
+            </div>
+            
+                <div class="imagen"><img src="img/Terraza-bohemia.webp" alt="Terraza-mesas"></div>
+            </div>
+        </section>
+
+
+        <section class="reserva">
+            <section class="reserva__contenido">
+                <div class="texto">
+                    <div class="texto__titulos">
+                        <div class="contenido__titulo--rectangulo background-rosa"></div>
+                        <h2 class="contenido__titulo--letras">Reserva</h2>
+                    </div>
+
+                    <h1 class="contenido__titulo--subtitulo">Tu plan. <span class="span-rosa">Nuestra casa.</span></h1> 
+                    <p class="contenido__parrafo"> Para cumpleaños, cenas improvisadas y reuniones de esas que terminan pidiendo otro postre.</p>
+                </div>
+
+                <div class="informacion">
+                    <div class="ubicacion">
+                        <div class="circulo"><img src="img/ubicacion-negro.svg" alt="icon-ubicacion"></div>
+                        <div class="ubicacion__texto">
+                            <h4>Nos encontramos aquí</h4>
+                            <p>Calle de la Alegría, 12</p>
+                            <p>49000 Zamora, España</p>
+                            <a href="https://maps.app.goo.gl/bPSEc5PCv7UH22nLA" target="_blank">Abrir mapa</a>
+                        </div>
+                    </div>
+                    <div class="horarios">
+                        <div class="circulo"><img src="img/calendario.svg" alt="icon-calendario"></div>
+                        <div class="horarios__texto">
+                            <h4>Horarios</h4>
+                            <p>Martes - Domingo</p>
+                            <p>13:00 - 16:00 / 19:00 - 23:00</p>
+                            <p>Lunes cerrado</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cuadrado">
+                    <p>¿Sois más de 8 personas o preparáis una sorpresa?</p>
+                    <p>Cuéntanoslo en observaciones</p>
+                </div>
+            </section>
+
+
+            <section class="reserva__formulario">
+                <div class="texto">
+                    <div class="texto__titulos">
+                        <div class="contenido__titulo--rectangulo background-amarillo"></div>
+                        <h2 class="contenido__titulo--letras">Formulario de reserva</h2>
+                    </div>
+                <h3 class="formulario__titulo">Vamos a organizarlo.</h3>    
+                </div>
+                
+                <!-- formulario -->
+                <form class="formulario" method="">
+
+                    <div class="formulario__fila">
+                        <div class="formulario__campo">
+                            <label for="nombre">Nombre*</label>
+                            <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+                        </div>
+                        <div class="formulario__campo">
+                            <label for="apellido">Apellido*</label>
+                            <input type="text" id="apellido" name="apellido" placeholder="Tus apellidos" required>
+                        </div>
+                    </div>
+
+                    <div class="formulario__campo">
+                        <label for="correo">Correo electrónico*</label>
+                        <input type="email" id="correo" name="correo" placeholder="hola@ejemplo.com" required>
+                    </div>
+
+                    <div class="formulario__fila">
+
+                        <div class="formulario__campo">
+                            <label for="fecha">Fecha*</label>
+                            <input type="date" id="fecha" name="fecha" required>
+                        </div>
+
+                        <div class="formulario__campo">
+                            <label for="hora">Hora*</label>
+                            <select id="hora" name="hora" required>
+                                <option value="" disabled selected>Selecciona hora</option>
+                                <option value="13:00">13:00</option>
+                                <option value="13:30">13:30</option>
+                                <option value="14:00">14:00</option>
+                                <option value="14:30">14:30</option>
+                                <option value="15:00">15:00</option>
+                                <option value="15:30">15:30</option>
+                                <option value="19:00">19:00</option>
+                                <option value="19:30">19:30</option>
+                                <option value="20:00">20:00</option>
+                                <option value="20:30">20:30</option>
+                                <option value="21:00">21:00</option>
+                                <option value="21:30">21:30</option>
+                                <option value="22:00">22:00</option>
+                                <option value="22:30">22:30</option>
+                            </select>
+                        </div>
+
+                    </div>
+
+                    <div class="formulario__campo">
+                        <label for="comensales">Número de comensales*</label>
+
+                        <select id="comensales" name="comensales" required>
+                            <option value="" disabled selected>¿Cuántos seréis?</option>
+                            <option value="1">1 persona</option>
+                            <option value="2">2 personas</option>
+                            <option value="3">3 personas</option>
+                            <option value="4">4 personas</option>
+                            <option value="5">5 personas</option>
+                            <option value="6">6 personas</option>
+                            <option value="7">7 personas</option>
+                            <option value="8">8 personas</option>
+                            <option value="mas-de-8">Más de 8 personas</option>
+                        </select>
+                    </div>
+
+                    <div class="formulario__campo">
+                        <label for="observaciones">¿Algo que debamos saber?</label>
+                        <textarea id="observaciones" name="observaciones" placeholder="Cumpleaños, alergias, sorpresa..." rows="6"></textarea>
+                    </div>
+
+                    <div class="formulario__privacidad">
+                        <input type="checkbox" id="privacidad" name="privacidad" required>
+                        <label for="privacidad">He leído la información de privacidad y acepto el tratamiento de mis datos para gestionar esta solicitud </label>
+                    </div>
+
+                    <button type="submit" class="formulario__boton">Solicitar reserva</button>
+
+                </form> <!-- FIN DEL FORMULARIO-->
+
+            </section>
+
+        </section>
+    </main>
+
+    <!-- FOOOOOOOOOOOOOOOOOOOOTER -->
+     <footer>
+        <section class="jarana">
+            <div class="jarana__descripcion"><img src="/img/Logotipo-JARANA-blanco.svg" alt="JARANA!">
+            <p>Gastronomía del mundo</p>
+            <p>Celebraciones de aquí.</p>
+            </div>
+
+            <div class="jarana__explora"> 
+                <h4>EXPLORA</h4>
+                <p><a href="carta.html">La carta</a></p>
+                <p><a href="Jarana.html">Nuestra Jarana</a></p>
+                <p><a href="blog.html">Blog</a></p>
+            </div>
+
+            <div class="jarana__ayuda"> 
+                <h4>TE AYUDAMOS</h4>
+                <p><a href="reserva.html">Reservas</a></p>
+                <p><a href="contacto.html">Contacto y FAQ</a></p>
+                <p><a href="contacto.html">Trabaja con nosotros</a></p>
+            </div>
+
+            <div class="jarana__vernos"> 
+                <h4>VEN A VERNOS</h4>
+                <p>C/ de la Alegría</p>
+                <p>49000, Zamora</p>
+                <p>Mar, Dom - 13:00 23:00</p>
+            </div>
+        </section>
+        <hr>
+
+        <section class="bandeja">
+            <div class="bandeja__jarana">
+                <h2>Un poquito de JARANA <br>en tu bandeja</h2>
+                <p>Novedades, platos nuevos y planes para celebrar</p>
+            </div>
+
+            <div class="correo">
+                <input type="email" class="correo__electronico" placeholder="Tu correo electrónico" required>
+                 <button type="submit" class="correo__boton"> <img src="/img/icono-flecha-derecha-negra.svg" alt="flecha"> </button>
+            </div>
+        </section>
+        <hr>
+        <section class="politica">
+            <div class="politica__proyecto">©2026 JARANA - Proyecto académico</div>
+            <div class="politica__privacidad">
+                <p><a>Privacidad</a></p>
+                <p><a>Aviso legal</a></p>
+                <p><a>Cookies</a></p>
+            </div>
+            <div class="politica__redes">
+                <img src="img/whatsapp.svg" alt="whatsapp">
+                <img src="img/youTube.svg" alt="youTube">
+                <img src="img/tiktok.svg" alt="tiktok">
+                <img src="img/instagram.svg" alt="instagram">
+                <img src="img/twitter.svg" alt="X/twitter">
+            </div>
+        </section>
+
+    </footer>
+</body>
+</html>

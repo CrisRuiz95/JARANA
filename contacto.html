@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto</title>
+    <link rel="stylesheet" href="css/contacto.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/titulos-generales.css">
+    <!-- Google Fonts  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=DynaPuff:wght@400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+   <!-- ICONO GENERAL-->
+    <link rel="icon" type="image/webp" href="assets/favicon.webp">
+    <!-- ICONOS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <script defer src="js/menu.js"> </script>
+</head>
+<body>
+    <header>
+       
+        <div class="logo">
+            <a href="/index.html"><img src="img/Logotipo burbuja brillante JARANA!.webp" alt="Logo de la empresa"></a>
+        </div> 
+        
+        <button class="abrir"><i class="fa-solid fa-bars"></i></button>
+            <nav>  
+
+        <div class="nav__cabecera">
+            <span>¡Qué empiece la Jarana!</span>
+        <button class="cerrar"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+                <ul>
+                    <li><a href="index.html" >Inicio</a></li>
+                    <li><a href="carta.html">La carta</a></li>
+                    <li><a href="Jarana.html">Nuestra jarana</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contacto.html" class="activo">Contacto</a></li>
+                </ul>
+            </nav>
+         <a href="reserva.html" class="btn-reserva">Reserva tu mesa</a>
+    </header>
+    
+    <main>
+        <section class="puerta">
+            <div class="puerta__contenido">
+            <div class="texto">
+                    <div class="texto__titulos">
+                    <div class="contenido__titulo--rectangulo background-azul"></div>
+                    <h2 class="contenido__titulo--letras letras-blancas">¿Hablamos?</h2>
+                    </div>
+
+                    <h1 class="contenido__titulo--subtitulo letras-blancas">Estamos al otro lado de la <span class="span-azul">puerta.</span></h1> 
+                    <p class="contenido__parrafo"> Una duda, una idea, una celebración en mente o ganas de trabajar con nosotros. ¡Cuéntanos!</p>
+            </div>
+            
+                <div class="imagen"><img src="img/Restaurante-Jarana-entrada.webp" alt="Terraza-mesas"></div>
+            </div>
+        </section>
+
+
+        <section class="encuentranos">
+            <section class="encuentranos__contenido">
+                <div class="texto">
+                    <div class="texto__titulos">
+                        <div class="contenido__titulo--rectangulo background-azul"></div>
+                        <h2 class="contenido__titulo--letras">encuentrános</h2>
+                    </div>
+
+                    <h1 class="contenido__titulo--subtitulo">Ven a decir <span class="span-azul">hola.</span></h1> 
+                    <p class="contenido__parrafo"> Estamos aquí para cualquier duda, evento o simplemente para contarte tu próxima jarana.</p>
+                </div>
+
+                <div class="informacion">
+                    <div class="ubicacion">
+                        <div class="circulo"><img src="img/ubicacion-negro.svg" alt="icon-ubicacion"></div>
+                        <div class="ubicacion__texto">
+                            <h4>Dirección</h4>
+                            <p>Calle de la Alegría, 12</p>
+                            <p>49000 Zamora, España</p>
+                        </div>
+                    </div>
+                    <div class="telefono">
+                        <div class="circulo"><img src="img/telefono-movil.svg" alt="icon-ubicacion"></div>
+                        <div class="telefono__texto">
+                            <h4>Teléfono</h4>
+                            <p>980 000 123</p>
+                        </div>
+                    </div>
+                    <div class="correo">
+                        <div class="circulo"><img src="img/correo-electronico.svg" alt="icon-ubicacion"></div>
+                        <div class="correo__texto">
+                            <h4>Correo electrónico</h4>
+                            <p>hola@jarana.com</p>
+                        </div>
+                    </div>
+                    <div class="horarios">
+                        <div class="circulo"><img src="img/calendario.svg" alt="icon-calendario"></div>
+                        <div class="horarios__texto">
+                            <h4>Horarios</h4>
+                            <p>Martes - Domingo</p>
+                            <p>13:00 - 16:00 / 19:00 - 23:00</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+            <section class="encuentranos__formulario">
+
+    <div class="texto">
+        <div class="texto__titulos">
+            <div class="contenido__titulo--rectangulo background-naranja"></div>
+            <h2 class="contenido__titulo--letras">Escríbenos</h2>
+        </div>
+
+        <h3 class="formulario__titulo">Te leemos.</h3>
+    </div>
+
+    <!-- FORMULARIO DE CONTACTO -->
+
+    <form class="formulario" method="post">
+
+        <div class="formulario__fila">
+            <div class="formulario__campo">
+                <label for="nombre">Nombre*</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+            </div>
+
+            <div class="formulario__campo">
+                <label for="correo">Correo electrónico*</label>
+                <input type="email" id="correo" name="correo" placeholder="Tu correo" required>
+            </div>
+        </div>
+
+        <div class="formulario__campo">
+            <label for="motivo">¿Por qué nos escribes?*</label>
+
+            <select id="motivo" name="motivo" required>
+                <option value="" disabled selected>Selecciona una opción</option>
+                <option value="informacion">Información general</option>
+                <option value="alergias">Alergias e intolerancias</option>
+                <option value="sugerencias">Sugerencias</option>
+                <option value="trabajo">Trabaja con nosotros</option>
+                <option value="otros">Otros motivos</option>
+            </select>
+        </div>
+
+        <div class="formulario__campo">
+            <label for="mensaje">Tu mensaje*</label>
+            <textarea id="mensaje" name="mensaje"placeholder="Cuéntanos..." rows="6" required></textarea>
+        </div>
+
+        <div class="formulario__privacidad">
+            <input type="checkbox" id="privacidad" name="privacidad" required>
+
+            <label for="privacidad">
+                Acepto la información de privacidad para gestionar el mensaje.
+            </label>
+        </div>
+
+        <button type="submit" class="formulario__boton">Enviar mensaje</button>
+
+    </form> <!-- FIN DEL FORMULARIO -->
+    </section>
+    </section>
+
+    <section class="mapa">
+        <a class="mapa__enlace" href="https://maps.app.goo.gl/bPSEc5PCv7UH22nLA" target="_blank">
+        <p class="mapa__titulo">Clícame para ver la ubicación en un mapa real</p>
+        <img class="mapa__imagen" src="img/Mapa-Zamora.png" alt="Mapa de Zamora donde se encuentra JARANA">
+        </a>
+    </section>
+
+    <section class="faq">
+        <div class="faq__contenido">
+            <div class="texto">
+            <div class="texto__titulos">
+                <div class="contenido__titulo--rectangulo background-azul"></div>
+                <h2 class="contenido__titulo--letras"> Preguntas que nos hacéis mucho</h2>
+            </div>
+
+            <h1 class="contenido__titulo--subtitulo"> Preguntar también es <span class="span-azul">parte del plan.</span></h1>
+        </div>
+
+        <div class="faq__acordeon">
+            <div class="faq__item">
+                <button class="faq__pregunta">¿Puedo celebrar mi cumpleaños en JARANA?</button>
+                <span class="faq__icono"> + </span>
+            </div>
+
+            <div class="faq__item">
+                <button class="faq__pregunta">¿Tenéis opciones vegetarianas?</button>
+                <span class="faq__icono"> + </span>
+            </div>
+
+            <div class="faq__item">
+                <button class="faq__pregunta">Tengo una alergia o intolerancia ¿Qué hago?</button>
+                <span class="faq__icono"> + </span>
+            </div>
+
+            <div class="faq__item">
+                <button class="faq__pregunta">¿Puedo modificar o cancelar una reserva?</button>
+                <span class="faq__icono"> + </span>
+            </div>
+
+            <div class="faq__item">
+                <button class="faq__pregunta">¿Buscáis gente para el equipo?</button>
+                <span class="faq__icono"> + </span>
+            </div>
+        </div>
+        </div>
+    </section>
+    </main>
+</body>
+</html>

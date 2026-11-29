@@ -1,0 +1,233 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+footer{
+    background-color: var(--negro);
+    min-height: 60dvh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+.jarana{
+    min-height: 15dvh;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    color: #999999;
+    width: 90%;
+    max-width: 1800px;
+    margin: 5rem auto;
+}
+.jarana img{
+    width: clamp(6rem, 40vw, 170px);
+    max-width: 100%;
+    height: auto;
+}
+.jarana__descripcion p{
+    color: #999999;
+    margin-bottom:0.5rem ;
+    font-size: large;
+}
+.jarana__explora h4, .jarana__ayuda h4, .jarana__vernos h4 {
+    color: var(--amarillo);
+    margin-bottom: 2rem;
+}
+
+.jarana__explora p, .jarana__ayuda p, .jarana__vernos p {
+     margin-bottom: 1.5rem;
+}
+.jarana__explora a, .jarana__ayuda a, .jarana__vernos a {
+    font-family: var(--texto);
+    color: #999999;
+    font-size: large;
+}
+
+.jarana__explora a:hover, .jarana__ayuda a:hover, .jarana__vernos a:hover {
+    color: var(--naranja);
+}
+
+/********************  BANDEJA **************/
+.bandeja{
+    min-height: 15dvh;
+    width: 90%;
+    max-width: 1800px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+.bandeja__jarana h2{
+    font-family: var(--titulos-principal);
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+.bandeja__jarana p{
+    color: #999999;
+}
+.correo {
+    display: flex;
+    align-items: stretch;
+    width: clamp(16rem, 22vw, 22rem);
+    height: clamp(2.5rem, 3vw, 3rem);
+}
+.correo__boton {
+    flex-shrink: 0;
+}
+.correo__electronico {
+    flex: 1;
+    min-width: 0;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #777;
+    outline: none;
+    color: white;
+    font-family: var(--texto);
+    font-size: clamp(0.75rem, 0.8vw, 0.9rem);
+    padding: 0 0.5rem;
+}
+
+.correo__electronico::placeholder {
+    color: #999;
+}
+.correo__electronico:focus {
+    border-bottom: 1px solid var(--amarillo);
+    color: var(--amarillo);
+}
+
+.correo__boton {
+    width: clamp(2.5rem, 3vw, 3rem);
+    border: 1px solid #777;
+    background-color: #ddd;
+    color: black;
+    font-size: clamp(1.5rem, 1.8vw, 2rem);
+    cursor: pointer;
+    transition: background-color 0.3s;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.correo__boton:hover {
+    background-color: var(--naranja);
+}
+
+.politica{
+    min-height: 5dvh;
+    width: 90%;
+    max-width: 1800px;
+    margin: 0 auto;
+    display: flex;
+    color: #999;
+    justify-content: space-between;
+    align-items: center;
+}
+.politica__privacidad{
+    width: clamp(20rem, 28vw, 35rem);
+    display: flex;
+    justify-content: space-between;
+}
+.politica__privacidad a{
+    font-family: var(--texto);
+    color: #999;
+}
+.politica__privacidad a:hover{
+    color: var(--naranja);
+    cursor: pointer;
+}
+.politica__redes{
+    display: flex;
+    width: clamp(9rem, 12vw, 12rem);
+    justify-content: space-between;
+}
+.politica__redes img{
+    cursor: pointer;
+}
+footer hr{
+    width: 90%;
+    max-width: 1800px;
+    margin: 0 auto;
+}
+
+
+@media screen and ( max-width: 1032px){
+    footer{
+        min-height: auto;
+    }
+    .jarana{
+        min-height: auto;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2rem;
+        margin: 3rem auto;
+    }
+    .jarana__explora h4, .jarana__ayuda h4, .jarana__vernos h4 {
+        margin-bottom: 1.5rem;
+    }
+    .jarana__explora p, .jarana__ayuda p, .jarana__vernos p {
+        margin-bottom: 1rem;
+    }
+    .bandeja {
+        min-height: auto;
+        margin: 2rem auto;
+        gap: 2rem;
+    }
+    .politica {
+        min-height: auto;
+        margin: 2rem auto;
+        flex-wrap: wrap;
+        gap: 1.5rem;
+    }
+}
+
+@media screen and (max-width: 800px) {
+
+    .jarana {
+        grid-template-columns: 1fr;
+        margin: 2rem auto;
+    }
+
+    .jarana__descripcion {
+        text-align: center;
+    }
+
+    .bandeja {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1.5rem;
+    }
+
+    .bandeja__jarana h2 {
+        font-size: clamp(1.5rem, 5vw, 2rem);
+    }
+
+    .bandeja__jarana h2 br {
+        display: none;
+    }
+
+    .correo {
+        width: 100%;
+        max-width: 22rem;
+    }
+
+    .politica {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .politica__privacidad {
+        width: 100%;
+        max-width: 20rem;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1rem;
+    }
+
+    .politica__redes {
+        max-width: 100%;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+    }
+}

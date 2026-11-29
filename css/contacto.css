@@ -1,0 +1,484 @@
+.puerta{
+    height: 70dvh;
+    background-color: var(--negro);
+}
+.puerta__contenido{
+    max-width: 1800px;
+    width: 90%;
+    height: 100%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.texto{
+    width: 50%;  
+}
+.imagen{
+    width:50%;
+}
+.texto__titulos{
+    display: flex;
+    align-items: center;
+}
+.imagen img{
+    display: block;
+    width: 100%;
+    height: auto;  
+}
+.contenido__parrafo{
+    width: 90%;
+}
+
+/* Empezamos con las secciones que confieren a el formulario*/
+/* Primero sus titutlos*/
+.encuentranos{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    max-width: 1800px;
+    width: 90%;
+    margin: 0 auto;
+    padding: clamp(4rem, 6.5vw, 10rem) 0;
+}
+
+.encuentranos__contenido{
+    width:35%;
+}
+.encuentranos__contenido .texto{
+    width:100%;
+}
+.encuentranos__formulario{
+    width:65%;
+    background-color: var(--blanco-crudo);
+    border: 1px solid #D2D2D2;
+}
+.encuentranos .texto__titulos {
+    margin-top: 0 ; 
+ }
+
+.encuentranos .contenido__titulo--subtitulo span{
+    display: block;
+}
+.encuentranos .contenido__parrafo{
+    width: 87%;
+    font-size: 1.2rem;
+    margin-top: 1rem;
+}
+/* luego los iconos e información complementaria*/
+.encuentranos .informacion {
+    display: flex;
+    flex-direction: column;
+    row-gap: 2rem;
+    margin-top: 2rem;
+}
+
+.encuentranos .informacion > div {
+    display: flex;
+    align-items: center;
+    min-height: 5rem;
+    flex-shrink: 0;
+    gap: 1rem;
+}
+.encuentranos .ubicacion, .encuentranos .telefono, .encuentranos .correo, .encuentranos .horarios {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    margin: 0;
+}
+.circulo{
+    width: 5rem;
+    height: 5rem;
+    background-color: var(--amarillo);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+.circulo img{
+    display: block;
+    width: 60%;
+}
+.ubicacion__texto h4, .horarios__texto h4, .telefono__texto h4, .correo__texto h4{
+    font-size: 1.2rem;
+}
+.ubicacion__texto p, .horarios__texto p, .telefono__texto p, .correo__texto p{
+    font-size: 1rem;
+    margin-top: 0.5rem;
+}
+.encuentranos .horarios{
+    margin-bottom: 3.5rem;
+}
+
+/* VAMOS AHORA CON EL ESTILO DEL FORMULARIO */
+.encuentranos__formulario .texto, .formulario{
+    width: 90%;
+    margin: 0 auto;
+}
+.encuentranos__formulario > .texto {
+    padding-top: 2rem;
+}
+.formulario__titulo{
+    font-family: var(--titulos-principal);
+    font-size: 3rem;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    padding-bottom: 2rem;
+}
+.formulario__fila{
+    display: flex;
+    justify-content: space-between;
+}
+.formulario__fila .formulario__campo {
+    width: 46%;
+}
+.formulario__campo {
+    display: flex;
+    flex-direction: column;
+}
+.formulario__campo label {
+    font-weight: 600;
+    font-size: 1rem;
+}
+.formulario__campo input, .formulario__campo select, .formulario__campo textarea {
+    min-width: 0;
+    background-color: var(--blanco);
+    border: 1px solid var(--negro);
+    padding: 1rem;
+    font-family: var(--texto);
+    font-size: 1rem;
+}
+.formulario__campo textarea {
+    resize: vertical;
+    min-height: 8rem;
+}
+.formulario__campo input:focus, .formulario__campo select:focus, .formulario__campo textarea:focus {
+    outline: 2px solid var(--rosa);
+}
+.formulario__privacidad {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+}
+.formulario__privacidad input {
+    accent-color: var(--rosa);
+    cursor: pointer;
+}
+.formulario__privacidad label {
+    font-size: 0.8rem;
+    line-height: 1.5;
+}
+.formulario__boton {
+    align-self: flex-start;
+    background-color: var(--amarillo);
+    color: var(--negro);
+    border: none;
+    border-radius: 50px;
+    padding: 1.3rem 2.5rem;
+    font-family: var(--texto);
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.formulario__boton:hover {
+    transform: translateY(-4px);
+    box-shadow: 5px 7px 0 var(--rosa);
+}
+/* MAPA*/
+.mapa{
+    width: 100%;
+}
+.mapa__titulo {
+    font-family: var(--titulos-secundario);
+    font-size: clamp(1.2rem, 2.5vw, 2.5rem);
+    font-weight: 900;
+    color: var(--azul);
+    text-align: center;
+    margin-bottom: 0.5rem;
+}
+.mapa__imagen {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+.mapa__imagen {
+    transition: filter 0.3s;
+}
+
+.mapa__enlace:hover .mapa__imagen {
+    filter: brightness(0.9);
+}
+
+.mapa__enlace:hover .mapa__titulo {
+    color: var(--naranja);
+}
+/* ACORDEON DE LAS FAQS*/
+.faq{
+    width: 100%;
+    padding: clamp(3rem, 6vw, 9rem) 0;
+}
+.faq__contenido{
+    max-width:1000px;
+    width: 90%;
+    margin: 0 auto;
+}
+.faq .texto {
+    width: 100%;
+}
+.faq .texto__titulos{
+    width:100%;
+}
+.faq .contenido__titulo--subtitulo {
+    width: 100%;
+}
+.faq__acordeon {
+    width: 100%;
+    margin: 3rem auto 0;
+    border-top: 1px solid #D2D2D2;
+}
+.faq__item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    padding: 2rem 0;
+    border-bottom: 1px solid #D2D2D2;
+}
+.faq__pregunta{
+    width:75%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: transparent;
+    border: none;
+    font-family: var(--texto);
+    font-size: 1.2rem;
+    font-weight: 600;
+    text-align: left;
+    cursor: pointer;
+    gap: 1rem;
+    padding: 0;
+}
+.faq__icono {
+    font-size: 2rem;
+    font-weight: 400;
+    flex-shrink: 0;
+    cursor: pointer;
+}
+@media (max-width: 1366px) {
+
+    .puerta {
+        height: auto;
+    }
+
+    .puerta__contenido {
+        padding: 4rem 0;
+        height: auto;
+    }
+
+    .puerta .texto__titulos {
+        margin-top: 0;
+    }
+
+    .puerta .imagen {
+        margin-top: 0;
+    }
+
+    .puerta .contenido__titulo--subtitulo {
+        font-size: clamp(2rem, 4vw, 3.5rem);
+    }
+
+    .puerta .contenido__parrafo {
+        font-size: 1rem;
+    }
+
+    .encuentranos {
+        padding: 4rem 0;
+    }
+    .encuentranos__contenido {
+        width: 35%;
+    }
+    .encuentranos__formulario {
+        width: 60%;
+    }
+    .encuentranos .contenido__parrafo {
+        font-size: 1rem;
+    }
+
+    .ubicacion, .horarios, .telefono, .correo {
+        gap: 1rem;
+    }
+    .circulo {
+        width: 4rem;
+        height: 4rem;
+    }
+    .ubicacion__texto h4, .horarios__texto h4, .telefono h4, .correo h4{
+        font-size: 0.9rem;
+    }
+
+    .ubicacion__texto p, .horarios__texto p, .telefono p, .correo p {
+        font-size: 0.8rem;
+    }
+    /* FORMULARIO */
+
+    .formulario__titulo {
+        font-size: 1.7rem;
+    }
+    .formulario__campo input, .formulario__campo select, .formulario__campo textarea {
+        padding: 0.8rem;
+        font-size: 0.9rem;
+    }
+    .formulario__fila .formulario__campo {
+        min-width: 0;
+    }
+    /* ACORDEON*/
+    .faq {
+        margin-top: 2rem;
+    }
+    .faq .texto__titulos {
+        margin-top: 0;
+    }
+    .faq__contenido{
+        width:85%;
+    }
+     .faq .contenido__titulo--subtitulo {
+        font-size: clamp(2.5rem, 5vw, 4rem);
+    }
+    .faq__acordeon {
+        margin-top: 2.5rem;
+    }
+    .faq__item {
+        padding: 1.5rem 0;
+    }
+    .faq__pregunta {
+        font-size: 1rem;
+    }
+    .faq__icono {
+        font-size: 1.8rem;
+    }
+}
+
+@media screen and (max-width: 800px) {
+    .puerta {
+        height: auto;
+    }
+    .puerta__contenido {
+        flex-direction: column;
+        padding: 3rem 0;
+        gap: 1rem;
+    }
+    .puerta .texto {
+        width: 100%;
+    }
+    .puerta .contenido__parrafo {
+        width: 95%;
+        margin: 1rem 0;
+        font-size: 0.9rem;
+    }
+    .puerta .imagen {
+        width: 100%;
+    }
+    
+    .encuentranos {
+        flex-direction: column;
+    }
+    .encuentranos .contenido__parrafo {
+        width: 95%;
+        margin: 1rem 0 0;
+    }
+    .encuentranos__contenido, .encuentranos__formulario {
+        width: 100%;
+    }
+    .encuentranos .contenido__titulo--subtitulo {
+        font-size: clamp(2.5rem, 7vw, 4rem);
+    }
+    .encuentranos .contenido__titulo--subtitulo span{
+        display: inline-block;
+    }
+    .encuentranos .informacion {
+        height: auto;
+    }
+    .encuentranos .informacion > div {
+        flex-wrap: wrap;
+        height: auto;
+        min-height: auto;
+        flex: 0 0 auto;
+        gap: 1rem;
+    }
+    .encuentranos__formulario .texto {
+        width: 90%;
+    }
+    .formulario__titulo {
+        font-size: 1.5rem;
+        overflow-wrap: break-word;
+    }
+    .formulario__fila {
+        flex-direction: column;
+        gap: 1.2rem;
+    }
+    .formulario__fila .formulario__campo {
+        width: 100%;
+    }
+    .formulario__campo {
+        gap: 0.4rem;
+    }
+    .formulario__campo label {
+        font-size: 0.9rem;
+    }
+    .formulario__privacidad {
+        gap: 0.5rem;
+        flex-wrap: wrap;
+    }
+    .formulario__boton {
+        align-self: stretch;
+        white-space: normal;
+        overflow-wrap: break-word;
+    }
+    .mapa__titulo {
+        font-size: clamp(1rem, 4vw, 1.5rem);
+    }
+    /* ACORDEON */
+     .faq {
+        margin-top:1rem;
+    }
+    .faq__contenido {
+        width: 90%;
+    }
+    .faq .texto__titulos {
+        margin-top: 0;
+        justify-content: flex-start;
+    }
+    .faq .contenido__titulo--subtitulo {
+        font-size: clamp(2rem, 7vw, 3.5rem);
+        margin-top:1rem;
+        overflow-wrap: break-word;
+    }
+    .faq__acordeon {
+        margin-top: 2rem;
+    }
+    .faq__item {
+        padding: 1.2rem 0;
+        gap: 0.8rem;
+    }
+    .faq__pregunta {
+        width: auto;
+        flex: 1;
+        min-width: 0;
+        font-size: clamp(0.75rem, 2.5vw, 1rem);
+        line-height: 1.5;
+        overflow-wrap: anywhere;
+        padding: 0;
+    }
+    .faq__icono {
+        font-size: 1.5rem;
+        flex-shrink: 0;
+    }
+}

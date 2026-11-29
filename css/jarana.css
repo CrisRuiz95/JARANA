@@ -1,0 +1,554 @@
+.nuestraJarana{
+    height: 70dvh;
+    background-color: var(--naranja);
+}
+.nuestraJarana__contenido{
+    max-width: 1800px;
+    width: 90%;
+    height: 100%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+.texto{
+    width: 50%;  
+}
+.imagen{
+    width:50%;
+}
+.texto__titulos{
+    display: flex;
+    align-items: center;
+}
+.imagen img{
+    display: block;
+    width: 100%;
+    height: auto;  
+}
+.contenido__parrafo{
+    width: 93%;
+}
+.imagen-ondas{
+    display: flex;
+    justify-content: center;
+    margin-top: 5rem;
+    width: clamp(6rem, 9vw, 15rem);
+    height: auto;
+    position: absolute;
+    bottom: 15%;
+    left: 15%;
+}
+.imagen-ondas img, .imagen-cara img, .imagen-flecha img, .imagen-siempre img{
+    width: 100%;
+}
+.imagen-cara{
+    position: absolute;
+    top: 15%;
+    left: 25%;
+    width: clamp(4rem, 6vw, 10rem);
+}
+.imagen-flecha {
+    width: clamp(10rem, 15vw, 25rem);
+    position: absolute;
+    top: 15%;
+    left: 35%
+}
+.imagen-siempre{
+    position: absolute;
+    width: clamp(6rem, 9vw, 15rem);
+    top: 10%;
+    left: 75%;
+}
+
+
+.historia{
+   min-height: 80dvh;
+   background-color: var(--negro);
+   display: flex;
+   align-items: center;
+}
+.historia__contenido{
+    max-width: 1800px;
+    width: 90%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.historia-imagen{
+    width: 45%;
+    position: relative;
+    aspect-ratio: 1 / 1;
+}
+.historia-imagen img{
+    display: block;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    object-fit: contain; 
+    opacity: 0;
+    animation: aparecer 15s infinite;
+}
+.historia-imagen img:nth-child(1) {
+    animation-delay: 0s;
+}
+.historia-imagen img:nth-child(2) {
+    animation-delay: 5s;
+}
+.historia-imagen img:nth-child(3) {
+    animation-delay: 10s;
+}
+
+
+@keyframes aparecer {
+    0%, 43%, 100% {
+        opacity: 0;
+    }
+    10%, 33% {
+        opacity: 1;
+    }
+}
+
+
+.historia-texto{
+    width: 55%;
+    margin-left: 2rem;
+}
+.historia-texto .contenido__parrafo{
+    margin-top:1rem;
+}
+
+.btn-carta{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width:15rem;
+    margin-top: 2rem;
+    padding: 1.2rem;
+    border-radius: 50px;
+    cursor: pointer;
+    background-color: var(--amarillo);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.btn-carta:hover{
+    transform: translateY(-4px);
+    box-shadow: 5px 7px 0 var(--rosa);
+    color: var(--rosa);
+}
+.btn-carta a {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-family: var(--texto);
+    font-weight: bold;
+}
+.btn-carta a:hover{
+    filter: brightness(0) saturate(100%) invert(15%)
+        sepia(100%) saturate(7500%) hue-rotate(318deg);
+}
+.btn-carta img{
+    display: inline-block;
+    width: 1.5rem;
+    height: auto;
+    filter: brightness(0);
+}
+
+/************************ MANIFIESTO ********************/
+.manifiesto{
+    min-height: 70dvh;
+    background-color: var(--rosa);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.manifiesto__contenido{
+    margin: 0 auto;
+    max-width: 1800px;
+    width: 90%;
+}
+.manifiesto-texto{
+    width: 60%;
+}
+.manifiesto-pasos{
+    display: flex;
+    margin-top: 5rem;
+    justify-content: space-between;
+}
+.paso{
+    width: calc(100% / 4.5);
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    font-size: 1rem;
+    opacity: 0;
+}
+.manifiesto.visible .paso {
+    animation: paso 0.8s ease both;
+}
+
+@keyframes paso{
+    from{
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+    to{
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.manifiesto.visible .paso:nth-child(1){
+    animation-delay: 0s;
+}
+.manifiesto.visible .paso:nth-child(2){
+    animation-delay: 0.3s;
+}
+.manifiesto.visible .paso:nth-child(3){
+    animation-delay: 0.6s;
+}
+.manifiesto.visible .paso:nth-child(4){
+    animation-delay: 0.9s;
+}
+
+.paso hr{
+    border: 1px solid var(--amarillo);
+}
+.paso h4{
+    font-family: var(--titulos-principal);
+    color: var(--amarillo);
+}
+.paso h3{
+    font-family: var(--titulos-principal);
+}
+.paso p{
+    color: var(--blanco);
+}
+
+/************** PERSONAL ******************/
+.personal{
+    background-color: var(--blanco);
+    padding: 8rem 0;
+}
+.personal__contenido{
+    max-width: 1800px;
+    width: 90%;
+    margin: 0 auto 4rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.personal__titulos {
+    width: 65%;
+}
+.personal .contenido__parrafo{
+    width: 30%;
+}
+
+
+
+/* seccion de las cartas del personal */
+.contenido__tarjetas{
+    max-width: 1800px;
+    width: 90%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: clamp(1.5rem, 2vw, 3rem);
+}
+.personal .contenido__tarjetas--fila{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+.contenido__tarjetas__contorno{
+    min-width: 0;
+    background-color: var(--blanco);
+    border-radius: 2rem 2rem 0 0;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.4);
+    transition: transform 0.5s ease;
+}
+.contenido__tarjetas__contorno:hover {
+    transform: translateY(-5px);
+}
+.personal .contenido-imagen{
+    width: 100%;
+    aspect-ratio: 5 / 3;
+    background-position: center;
+    background-size: cover;
+}
+.contenido__tarjetasUno{
+    background-image: url(/img/01_Clara_La_chispa\ 1.webp);
+}
+.contenido__tarjetasDos{
+    background-image: url(/img/02_Marcos_El_anfitrion\ 1.webp);
+}
+.contenido__tarjetasTres{
+    background-image: url(/img/03_Vera_La_dulce\ 1.webp);
+}
+.contenido__tarjetasCuatro{
+    background-image: url(/img/04_Leo_El_terremoto\ 1.webp);
+}
+.contenido__tarjetasCinco{
+    background-image: url(/img/05_Luna_La_burbuja\ 1.webp);
+}
+.contenido__tarjetasSeis{
+    background-image: url(/img/06_Dani_El_fiestero\ 1.webp);
+}
+.personal .contenido-caracteristicas {
+    width: 88%;
+    margin: 1.5rem auto 0;
+}
+.contenido-caracteristicas h3 {
+    margin: 0;
+    color: var(--rosa);
+    text-transform: uppercase;
+    font-weight: 800;
+    font-size: clamp(0.75rem, 0.55vw, 1.25rem);
+}
+.personal .contenido-nombre {
+    width: 88%;
+    margin: 0.5rem auto;
+}
+.personal .contenido-nombre h1{
+    font-size: clamp(1.4rem, 1.6vw, 2.5rem);
+    margin: 0;
+}
+.personal .contenido-descripcion{
+    width: 88%;
+    margin: 0 auto;
+    padding-bottom: 3rem;
+}
+.contenido-descripcion p {
+    font-size: clamp(0.75rem, 0.8vw, 1.1rem);
+    color: #666666;
+    margin: 0rem;
+}
+
+/* AQUI VA LO QUE CONCIERNE DE LA SECCION AMARILLA / "AHORA" */
+
+.ahora{
+    background-color: var(--amarillo);
+    min-height: 30dvh;
+    display: flex;
+    flex-direction: column;
+}
+.titulos__ahora{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 90%;
+    max-width: 1800px;
+    min-height: 30dvh;
+    margin: 0 auto;
+}
+.titulos__ahora__texto{
+    width:50%;
+}
+.titulos__ahora__texto__titulo{
+    display: flex;
+    align-items: center;
+}
+.btn__ahora{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.2rem 1.8rem;
+    border-radius: 50px;
+    cursor: pointer;
+    background-color: var(--negro);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.btn__ahora:hover{
+    transform: translateY(-4px);
+    box-shadow: 5px 7px 0 var(--rosa);
+    color: var(--rosa);
+}
+.btn__ahora a {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-family: var(--texto);
+    color: var(--blanco);
+    font-weight: bold;
+}
+.btn__ahora a:hover{
+    filter: brightness(0) saturate(100%) invert(20%) sepia(100%) saturate(7000%) hue-rotate(315deg);
+}
+.btn__ahora img{
+    display: inline-block;
+    width: 1.5rem;
+    height: auto;
+}
+
+@media (max-width: 1366px){
+
+    .nuestraJarana{
+        height: auto;
+        padding: 5rem 0 5rem;
+    }
+    .nuestraJarana__contenido{
+        height: auto;
+        flex-direction: column;
+        gap: 3rem;
+    }
+    .nuestraJarana .texto{
+        width: 100%;
+    }
+    .nuestraJarana .imagen{
+        width: 100%;
+    }
+    .imagen-ondas, .imagen-cara, .imagen-flecha, .imagen-siempre{
+        display: none;
+    }
+
+
+    .historia{
+        min-height: auto;
+        padding: 5rem 0 0;
+    }
+    .historia__contenido{
+        flex-direction: column-reverse;
+    }
+    .historia-imagen{
+        width: 100%;
+        margin-top: -5rem;
+    }
+    .historia-texto{
+        width: 100%;
+        margin-left: 0;
+    }
+    .historia-texto .contenido__parrafo{
+        width: 100%;
+    }
+    .btn-carta{
+        margin: 2rem auto 0;
+    }
+
+
+    .manifiesto{
+        min-height: auto;
+        padding: 5rem 0;
+    }
+    .manifiesto-texto{
+        width: 85%;
+    }
+    .manifiesto-pasos{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 3rem;
+        margin-top: 3rem;
+    }
+    .paso{
+        width: 100%;
+    }
+
+
+    .personal{
+        padding: 5rem 0;
+    }
+    .personal__contenido{
+        margin-bottom: 3rem;
+        display: grid;
+    }
+    .personal__titulos {
+        width: 100%;
+    }
+    .personal .contenido__parrafo{
+        margin-top: 1rem;
+        width: 100%;
+    }
+    .personal .contenido__tarjetas{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2rem;
+    }
+    .personal .contenido__tarjetas--fila{
+        display: contents;
+    }
+
+
+    .ahora{
+        min-height: auto;
+        padding: 3rem 0;
+    }
+    .titulos__ahora{
+        min-height: auto;
+    }
+    .titulos__ahora__texto{
+        width: 60%;
+    }
+}
+
+@media (max-width: 800px){
+
+    .nuestraJarana{
+        padding: 3rem 0 3rem;
+    }
+    .nuestraJarana__contenido{
+        gap: 2rem;
+    }
+    .nuestraJarana .contenido__parrafo{
+        width: 100%;
+    }
+
+
+    .historia{
+        padding: 3rem 0 0;
+    }
+    .historia-imagen{
+        margin-top: -2rem;
+    }
+    .btn-carta{
+        width: fit-content;
+        padding: 1rem 1.5rem;
+    }
+
+
+    .manifiesto{
+        padding: 3rem 0;
+    }
+    .manifiesto-texto{
+        width: 100%;
+    }
+    .manifiesto-pasos{
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        margin-top: 2rem;
+    }
+
+
+    .personal{
+        padding: 3rem 0;
+    }
+    .personal__contenido{
+        margin-bottom: 2rem;
+    }
+    .personal .contenido__tarjetas{
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+    .personal .contenido-descripcion{
+        padding-bottom: 2rem;
+    }
+
+
+    .titulos__ahora{
+        flex-direction: column;
+        gap: 2rem;
+    }
+    .titulos__ahora__texto{
+        width: 100%;
+    }
+    .btn__ahora{
+        padding: 1rem 1.5rem;
+    }
+}

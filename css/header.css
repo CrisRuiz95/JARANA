@@ -1,0 +1,221 @@
+:root{
+    --rosa: #D6008B;
+    --negro: #000000;
+    --blanco: #ffffff;
+    --azul: #5EC2BC;
+    --amarillo: #F9FF75;
+    --naranja: #E67437;
+    --blanco-crudo: #FFF2EA;
+
+    --titulos-principal: "DynaPuff", sans-serif;
+    --titulos-secundario: "Dancing Script", cursive;
+    --texto: "Montserrat", sans-serif;
+}
+
+@font-face {
+    font-family: "marca";
+    src: url(../assets/fonts/food-lover.ttf);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: var(--texto);
+
+}
+
+h1{
+    font-family: var(--titulos-principal);
+    font-size: clamp(2.5rem, 6vw, 6.4rem);
+    font-weight: bold;
+}
+h2{
+    font-family: var(--texto);
+    font-size: 1.2rem;
+    font-weight: bolder;
+}
+            /************* HEADER CON MENU **********************************/
+header{
+    height: calc(8dvh - 1px);
+    margin: 0 auto;
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0rem 5.5rem;
+    gap: 2rem;
+    background-color: var(--blanco);
+    border-bottom: 1px solid rgba(32, 34, 29, 0.08);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 2;
+}
+.logo img{
+    display: block;
+    width: clamp(6rem, 40vw, 170px);
+    max-width: 100%;
+    height: auto;
+}
+header nav{
+    margin-left: auto;
+}
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+    justify-content: flex-end;
+    align-items: center;
+    
+}
+header nav a {
+    white-space: nowrap;
+}
+a{
+    text-decoration: none;
+    font-family: var(--titulos-principal);
+    color: var(--negro);
+    font-size: 1em;
+}
+a:hover{
+    color: var(--rosa);
+}
+.activo{
+    color: var(--rosa);
+    border-bottom: 2px solid var(--rosa);
+    padding-bottom: 5px;
+}
+.btn-reserva{
+    padding: 1.2rem;
+    border-radius: 50px;
+    color: var(--blanco);
+    background-color: var(--negro);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    
+}
+.btn-reserva:hover{
+    transform: translateY(-4px);
+    box-shadow: 5px 7px 0 var(--rosa);
+}
+.abrir, .cerrar{
+    display: none;
+}
+.nav__cabecera{
+    display: none;
+}
+@media screen and (max-width: 1366px) {
+    .abrir{ 
+        display: block;
+        background-color: transparent;
+        width: 2rem;
+        height: 2rem;
+        border: none;
+        margin-left: auto;
+    }
+    .abrir i{
+        font-size: 2rem;
+    }
+    .cerrar{
+        display: block;
+        border: none;
+        background-color: transparent;
+    }
+    header nav a {
+        white-space: normal;
+    }
+    nav {
+        position: absolute;
+        top: 100%;
+        right: clamp(1rem, 4vw, 5.5rem);
+        width: clamp(220px, 30vw, 320px);
+        max-width: calc(100% - 5rem);
+        height: auto;
+        padding: 1.5rem;
+
+        background-color: var(--blanco);
+        border-radius: 0 0 1.5rem 1.5rem;
+        box-shadow: 6px 6px 0 var(--rosa);
+
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(-15px);
+
+        transition: none;
+    }
+
+    nav.desplegado {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+
+        transition: transform 0.4s ease, opacity 0.4s ease, visibility 0.4s;
+    }
+    nav ul {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+    }
+    nav li {
+        border-bottom: 1px solid #e5e5e5;
+    }
+    nav li:last-child {
+        border-bottom: none;
+    }
+    nav a {
+        display: block;
+        font-size: 1.2rem;
+        color: var(--negro);
+        padding: 1rem 0.5rem;
+        border-radius: 0.5rem;
+        transition: background-color 0.3s,
+                    color 0.3s,
+                    padding 0.3s;
+    }
+    nav .activo {
+        color: var(--rosa);
+        border-bottom: none;
+        padding: 1rem 0.5rem;
+    }
+    .nav__cabecera {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 1rem;
+        margin-bottom: 1rem;
+    }
+
+    .nav__cabecera span {
+        font-family: var(--texto);
+        font-size: clamp(0.6rem, 0.85vw, 0.85rem);
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        color: #888888;
+    }
+
+    .cerrar {
+        display: block;
+        margin-left: auto;
+        background-color: transparent;
+        border: none;
+        font-size: 1.5rem;
+        cursor: pointer;
+    }
+}
+@media screen and (max-width: 915px) {
+
+    header {
+        padding: 0 clamp(1rem, 4vw, 2rem);
+        justify-content: space-between;
+        gap: 1rem;
+    }
+
+    .btn-reserva {
+        display: none;
+    }
+
+    .abrir {
+        margin-left: auto;
+    }
+}

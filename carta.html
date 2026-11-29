@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La carta</title>
+    <link rel="stylesheet" href="css/carta.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/titulos-generales.css">
+    <!-- Google Fonts  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=DynaPuff:wght@400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+     <!-- ICONO GENERAL-->
+    <link rel="icon" type="image/webp" href="assets/favicon.webp">
+    <!-- ICONOS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <script defer src="js/menu.js"> </script>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <a href="/index.html"><img src="img/Logotipo burbuja brillante JARANA!.webp" alt="Logo de la empresa"></a>
+        </div> 
+        
+        <button class="abrir"><i class="fa-solid fa-bars"></i></button>
+            <nav>  
+
+        <div class="nav__cabecera">
+            <span>¡Qué empiece la Jarana!</span>
+        <button class="cerrar"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+                <ul>
+                    <li><a href="index.html" class="activo">Inicio</a></li>
+                    <li><a href="carta.html">La carta</a></li>
+                    <li><a href="Jarana.html">Nuestra jarana</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </nav>
+         <a href="reserva.html" class="btn-reserva">Reserva tu mesa</a>
+    </header>
+
+    <main>
+        <section class="bocado">
+            <div class="bocado__contenido">
+            <div class="texto">
+                    <div class="texto__titulos">
+                    <div class="contenido__titulo--rectangulo background-naranja"></div>
+                    <h2 class="contenido__titulo--letras">Un viaje de bocado en bocado</h2>
+                    </div>
+
+                    <h1 class="contenido__titulo--subtitulo">La carta está <span class="span-naranja">servida.</span></h1> 
+                    <p class="contenido__parrafo"> Un poco de todo el mundo, mucho para compartir y siempre  sitio para el postre.</p>
+            </div>
+            
+                <div class="imagen"><img src="img/Collage festivo de menú mexicano 1.webp" alt="collage-menú"></div>
+            </div>
+        </section>
+
+        <section class="carta">
+            <!-- Aquí van los titulos-->
+            <div class="titulos">
+                <div class="contenido__carta">
+                    <div class="contenido__carta__titulos">
+                    <div class="contenido__titulo--rectangulo background-rosa"></div>
+                     <h2 class="contenido__titulo--letras">Encuentra tu próximo favorito</h2>
+                    </div>
+                    <h1 class="contenido__titulo--subtitulo">¿Qué te pide el <span class="span-rosa">cuerpo?</span></h1> 
+                </div>  
+                <div class="contenido__parrafo">Busca por nombre, explora por cocina o déjate llevar por el antojo. La mesa está para probar.</div>
+            </div>
+
+            <!-- Aquí van los FILTROS -->
+            <section class="filtros-carta">
+            <div class="filtros">
+                <div class="filtro">
+                    <div class="buscador">
+                        <img src="/img/lupa.svg" alt="lupa">
+                        <input type="search" placeholder="Busca un plato, ingrediente..." aria-label="Buscar platos">
+                    </div>
+
+                    <select class="desplegable" aria-label="Cocinas">
+                        <option>Todas las cocinas</option>
+                        <option>Mexicana</option>
+                        <option>Asiática</option>
+                        <option>Americana</option>
+                        <option>Italiana</option>
+                        <option>Española</option>
+                    </select>
+
+                    <select class="desplegable" aria-label="Categorías">
+                        <option>Todas las categorías</option>
+                        <option>Para empezar</option>
+                        <option>Platos principales</option>
+                        <option>Vegetariano</option>
+                        <option>Vegano</option>
+                        <option>Algo Dulce</option>
+                        <option>Bebidas</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="complementario">
+                <div class="categorias">
+                    <button class="btn-categoria activo">Todo el menú</button>
+                    <button class="btn-categoria">Para empezar</button>
+                    <button class="btn-categoria">Platos principales</button>
+                    <button class="btn-categoria">Vegetariano</button>
+                    <button class="btn-categoria">Vegano</button>
+                    <button class="btn-categoria">Algo dulce</button>
+                    <button class="btn-categoria">Bebidas</button>
+                </div>
+
+                <div class="alergenos">
+                    <p>¿Tienes <strong>alergias</strong> o <strong>intolerancias</strong>? <span>Pregúntanos antes de pedir</span></p>
+                </div>
+            </div>
+        </section>
+
+            <section class="platos-carta">
+                <div class="contenido__tarjetas">
+                    <div class="contenido__tarjetas--fila">
+                    <div class="contenido__tarjetas__contorno">
+                        <div class="contenido__tarjetasUno contenido-imagen"></div> 
+                            <div class="contenido-caracteristicas"><h3>Asiática - Principales</h3></div> 
+                            <div class="contenido-nombre"><h1>Pollo K-pop</h1></div> 
+                            <div class="contenido-informacion">
+                                <div class="contenido-descripcion"><p>Bocados de pollo crujiente con salsa coreana y sésamo</p></div>
+                                <div class="contenido-precio"><h4>11,90€</h4></div>
+                            </div>
+                            <hr class="linea">
+                            <div class="plato">
+                                <div class="valoracion"><img src="img/estrella-valoracion.svg"><h4>4.8</h4></div>
+                                <div class="ver-plato">Ver plato</div>
+                            </div>
+                    </div>
+
+                    <div class="contenido__tarjetas__contorno">
+                        <div class="contenido__tarjetasDos contenido-imagen"></div> 
+                        <div class="contenido-caracteristicas"><h3>Italia - vegetariano - Principales</h3></div> 
+                            <div class="contenido-nombre"><h1>Burrata Bella</h1></div> 
+                            <div class="contenido-informacion">
+                                <div class="contenido-descripcion"><p>Burrata cremosa con tomates cherry, pesto de albahaca y pan crujiente.</p></div>
+                                <div class="contenido-precio"><h4>12,90€</h4></div>
+                            </div>
+                            <hr class="linea">
+                            <div class="plato">
+                                <div class="valoracion"><img src="img/estrella-valoracion.svg"><h4>4.7</h4></div>
+                                <div class="ver-plato">Ver plato</div>
+                            </div>
+                    </div>
+
+                    <div class="contenido__tarjetas__contorno">
+                        <div class="contenido__tarjetasTres contenido-imagen"></div> 
+                        <div class="contenido-caracteristicas"><h3>JApon - Entrantes</h3></div> 
+                            <div class="contenido-nombre"><h1>Gambas crujientes</h1></div> 
+                            <div class="contenido-informacion">
+                                <div class="contenido-descripcion"><p>Gambones crujientes en tempura con mayo japonesa picante.</p></div>
+                                <div class="contenido-precio"><h4>13,90€</h4></div>
+                            </div>
+                            <hr class="linea">
+                            <div class="plato">
+                                <div class="valoracion"><img src="img/estrella-valoracion.svg"><h4>4.9</h4></div>
+                                <div class="ver-plato">Ver plato</div>
+                            </div> 
+                    </div>
+                </div>
+                <div class="contenido__tarjetas--fila">
+                    <div class="contenido__tarjetas__contorno">
+                        <div class="contenido__tarjetasCuatro contenido-imagen"></div> 
+                            <div class="contenido-caracteristicas"><h3>Para compartir - Entrantes</h3></div> 
+                            <div class="contenido-nombre"><h1>Patatas sin control</h1></div> 
+                            <div class="contenido-informacion">
+                                <div class="contenido-descripcion"><p>Patatas doradas con cheddar fundido, bacon, jalapeños y cebolla crujiente.</p></div>
+                                <div class="contenido-precio"><h4>9,50€</h4></div>
+                            </div>
+                            <hr class="linea">
+                            <div class="plato">
+                                <div class="valoracion"><img src="img/estrella-valoracion.svg"><h4>4,8</h4></div>
+                                <div class="ver-plato">Ver plato</div>
+                            </div>
+                    </div>
+
+                    <div class="contenido__tarjetas__contorno">
+                        <div class="contenido__tarjetasCinco contenido-imagen"></div> 
+                        <div class="contenido-caracteristicas"><h3>Para compartir - México - Entrantes</h3></div> 
+                            <div class="contenido-nombre"><h1>Nachos locos</h1></div> 
+                            <div class="contenido-informacion">
+                                <div class="contenido-descripcion"><p>Totopos crujientes con cheddar fundido, guacamole y pico de gallo.</p></div>
+                                <div class="contenido-precio"><h4>10,90€</h4></div>
+                            </div>
+                            <hr class="linea">
+                            <div class="plato">
+                                <div class="valoracion"><img src="img/estrella-valoracion.svg"><h4>4,8</h4></div>
+                                <div class="ver-plato">Ver plato</div>
+                            </div> 
+                    </div>
+
+                    <div class="contenido__tarjetas__contorno">
+                        <div class="contenido__tarjetasSeis contenido-imagen"></div> 
+                        <div class="contenido-caracteristicas"><h3>Dulce -  Postres</h3></div> 
+                            <div class="contenido-nombre"><h1>Brownie Explosivo</h1></div> 
+                            <div class="contenido-informacion">
+                                <div class="contenido-descripcion"><p>Brownie caliente con helado de vainilla, chocolate fundido y crujiente de galleta.</p></div>
+                                <div class="contenido-precio"><h4>6,90€</h4></div>
+                            </div>
+                            <hr class="linea">
+                            <div class="plato">
+                                <div class="valoracion"><img src="img/estrella-valoracion.svg"><h4>4,8</h4></div>
+                                <div class="ver-plato">Ver plato</div>
+                            </div>
+                    </div>
+                </div>
+                <div class="contenido__tarjetas--fila">
+                    <div class="contenido__tarjetas__contorno">
+                        <div class="contenido__tarjetasSiete contenido-imagen"></div> 
+                            <div class="contenido-caracteristicas"><h3>Dulce - bebidas</h3></div> 
+                            <div class="contenido-nombre"><h1>blood ¡Boom!</h1></div> 
+                            <div class="contenido-informacion">
+                                <div class="contenido-descripcion"><p>Cóctel sin alcohol de fresas frescas, lima y hierbabuena con hielo picado.</p></div>
+                                <div class="contenido-precio"><h4>6,50€</h4></div>
+                            </div>
+                            <hr class="linea">
+                            <div class="plato">
+                                <div class="valoracion"><img src="img/estrella-valoracion.svg"><h4>4.7</h4></div>
+                                <div class="ver-plato">Ver plato</div>
+                            </div> 
+                    </div>
+
+                    <div class="contenido__tarjetas__contorno">
+                        <div class="contenido__tarjetasOcho contenido-imagen"></div> 
+                        <div class="contenido-caracteristicas"><h3>Americano- Principal</h3></div> 
+                            <div class="contenido-nombre"><h1>La jaranera </h1></div> 
+                            <div class="contenido-informacion">
+                                <div class="contenido-descripcion"><p>Doble smash burger con cheddar fundido, bacon crujiente y salsa especial de la casa.</p></div>
+                                <div class="contenido-precio"><h4>14,90€</h4></div>
+                            </div>
+                            <hr class="linea">
+                            <div class="plato">
+                                <div class="valoracion"><img src="img/estrella-valoracion.svg"><h4>5</h4></div>
+                                <div class="ver-plato">Ver plato</div>
+                            </div>
+                    </div>
+
+                    <div class="contenido__tarjetas__contorno">
+                        <div class="contenido__tarjetasNueve contenido-imagen"></div> 
+                        <div class="contenido-caracteristicas"><h3>Dulce - bebidas</h3></div> 
+                            <div class="contenido-nombre"><h1>Tropical desatado</h1></div> 
+                            <div class="contenido-informacion">
+                                <div class="contenido-descripcion"><p>Cóctel sin alcohol de maracuyá, naranja y lima con hierbabuena y hielo picado.</p></div>
+                                <div class="contenido-precio"><h4>6,50€</h4></div>
+                            </div>
+                            <hr class="linea">
+                            <div class="plato">
+                                <div class="valoracion"><img src="img/estrella-valoracion.svg"><h4>4.9</h4></div>
+                                <div class="ver-plato">Ver plato</div>
+                            </div>
+                    </div>
+                
+                </div>
+            </section>
+        </section>
+
+
+        <section class="mesa">
+            <div class="titulos__mesa">
+                <div class="titulos__mesa__texto">
+                        <div class="titulos__mesa__texto__titulo">
+                        <div class="contenido__titulo--rectangulo background-rosa"></div>
+                        <h2 class="contenido__titulo--letras">¿Ya se te ha abierto el apetito?</h2>
+                        </div>
+                        <h1 class="contenido__titulo--subtitulo">Tu mesa te <span class="span-rosa">espera.</span></h1> 
+                        <p class="titulos__mesa__texto__titulo--descripcion">ve con hambre, vuelve con una historia</p>
+                </div>
+
+                <div class="btn__mesa"> <a href=""> Reserva tu mesa <img src="img/reserva_mesa_blanco.svg"></a></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="jarana">
+            <div class="jarana__descripcion"><img src="/img/Logotipo-JARANA-blanco.svg" alt="JARANA!">
+            <p>Gastronomía del mundo</p>
+            <p>Celebraciones de aquí.</p>
+            </div>
+
+            <div class="jarana__explora"> 
+                <h4>EXPLORA</h4>
+                <p><a href="carta.html">La carta</a></p>
+                <p><a href="Jarana.html">Nuestra Jarana</a></p>
+                <p><a href="blog.html">Blog</a></p>
+            </div>
+
+            <div class="jarana__ayuda"> 
+                <h4>TE AYUDAMOS</h4>
+                <p><a href="reserva.html">Reservas</a></p>
+                <p><a href="contacto.html">Contacto y FAQ</a></p>
+                <p><a href="contacto.html">Trabaja con nosotros</a></p>
+            </div>
+
+            <div class="jarana__vernos"> 
+                <h4>VEN A VERNOS</h4>
+                <p>C/ de la Alegría</p>
+                <p>49000, Zamora</p>
+                <p>Mar, Dom - 13:00 23:00</p>
+            </div>
+        </div>
+        <hr>
+
+        <div class="bandeja">
+            <div class="bandeja__jarana">
+                <h2>Un poquito de JARANA <br>en tu bandeja</h2>
+                <p>Novedades, platos nuevos y planes para celebrar</p>
+            </div>
+
+            <div class="correo">
+                <input type="email" class="correo__electronico" placeholder="Tu correo electrónico" required>
+                 <button type="submit" class="correo__boton"> <img src="/img/icono-flecha-derecha-negra.svg" alt="flecha"> </button>
+            </div>
+        </div>
+        <hr>
+        <div class="politica">
+            <div class="politica__proyecto">©2026 JARANA - Proyecto académico</div>
+            <div class="politica__privacidad">
+                <p><a>Privacidad</a></p>
+                <p><a>Aviso legal</a></p>
+                <p><a>Cookies</a></p>
+            </div>
+            <div class="politica__redes">
+                <img src="img/whatsapp.svg" alt="whatsapp">
+                <img src="img/youTube.svg" alt="youTube">
+                <img src="img/tiktok.svg" alt="tiktok">
+                <img src="img/instagram.svg" alt="instagram">
+                <img src="img/twitter.svg" alt="X/twitter">
+            </div>
+        </div>
+
+    </footer>
+</body>
+</html>
