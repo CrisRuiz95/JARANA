@@ -246,14 +246,11 @@
 }
 .faq__item {
     display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 1rem;
-    padding: 2rem 0;
+    flex-direction: column;
     border-bottom: 1px solid #D2D2D2;
 }
 .faq__pregunta{
-    width:75%;
+    width:100%;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -263,16 +260,51 @@
     font-size: 1.2rem;
     font-weight: 600;
     text-align: left;
+    color: var(--negro);
     cursor: pointer;
     gap: 1rem;
-    padding: 0;
+    padding: 2rem 0;
 }
 .faq__icono {
     font-size: 2rem;
     font-weight: 400;
     flex-shrink: 0;
     cursor: pointer;
+    transition: transform 0.3s ease;
 }
+/* ROTACION DEL ICONO */
+
+.faq__item--activo .faq__icono{
+    transform: rotate(45deg);
+}
+
+/* RESPUESTA CERRADA */
+
+.faq__respuesta{
+    display: none;
+}
+
+.faq__respuesta p{
+    width: 90%;
+    font-family: var(--texto);
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.8;
+    color: #555;
+    margin-bottom: 2rem;
+}
+
+/* RESPUESTA ABIERTA */
+
+.faq__item--activo .faq__respuesta{
+   display: block;
+}
+
+.faq__item--activo .faq__respuesta p{
+    margin-bottom: 2rem;
+}
+
+
 @media (max-width: 1366px) {
 
     .puerta {
@@ -347,7 +379,7 @@
         margin-top: 0;
     }
     .faq__contenido{
-        width:85%;
+        width:90%;
     }
      .faq .contenido__titulo--subtitulo {
         font-size: clamp(2.5rem, 5vw, 4rem);
@@ -363,6 +395,11 @@
     }
     .faq__icono {
         font-size: 1.8rem;
+    }
+    .faq__respuesta p{
+        width: 95%;
+        font-size: clamp(0.9rem, 1.2vw, 1rem);
+        margin-bottom: 1.8rem;
     }
 }
 
@@ -447,14 +484,13 @@
     }
     /* ACORDEON */
      .faq {
-        margin-top:1rem;
+        padding: 3rem 0;
     }
     .faq__contenido {
         width: 90%;
     }
     .faq .texto__titulos {
-        margin-top: 0;
-        justify-content: flex-start;
+         width: 100%;
     }
     .faq .contenido__titulo--subtitulo {
         font-size: clamp(2rem, 7vw, 3.5rem);
@@ -464,21 +500,21 @@
     .faq__acordeon {
         margin-top: 2rem;
     }
-    .faq__item {
-        padding: 1.2rem 0;
-        gap: 0.8rem;
-    }
     .faq__pregunta {
-        width: auto;
-        flex: 1;
         min-width: 0;
         font-size: clamp(0.75rem, 2.5vw, 1rem);
         line-height: 1.5;
         overflow-wrap: anywhere;
-        padding: 0;
+        padding: 0.8rem 0;
     }
     .faq__icono {
         font-size: 1.5rem;
         flex-shrink: 0;
+    }
+    .faq__respuesta p{
+        width: 100%;
+        font-size: clamp(0.85rem, 0.3vw, 0.95rem);
+        line-height: 1.8;
+        margin-bottom: 1.2rem;
     }
 }
