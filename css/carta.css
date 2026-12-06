@@ -214,6 +214,49 @@
 .contenido__tarjetasNueve{
     background-image: url(../img/cartaNueve.webp);
 }
+.contenido__tarjetasDiez{
+    background-image: url(../img/cartaDiez.webp);
+}
+.contenido__tarjetasOnce{
+    background-image: url(../img/cartaOnce.webp);
+}
+.contenido__tarjetasDoce{
+    background-image: url(../img/cartaDoce.webp);
+}
+
+/* PAGINACIÓN */
+
+.paginacion{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+.paginacion__numero{
+    background: none;
+    border: none;
+    color: #666;
+    font-family: var(--titulos-principal);
+    font-size: clamp(1.2rem, 2vw, 2rem);
+    font-weight: 700;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+.paginacion__numero:hover{
+    color: var(--rosa);
+}
+.paginacion__numero.activo{
+    color: var(--blanco);
+}
+
+.contenido__tarjetas__contorno.oculto{
+    display: none;
+}
+.contenido__tarjetas--fila.oculto{
+    display: none;
+}
+
 .contenido-caracteristicas h3 {
     margin: 2rem 0 0 clamp(1.5rem, 1.5vw, 2rem);
     color: var(--rosa);
@@ -330,6 +373,149 @@
     height: auto;
 }
 
+
+/* LIGHTBOX */
+.lightbox{
+    position: fixed;
+    inset: 0;
+    z-index: 3;
+    background-color: #00000088;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s, visibility 0.3s;
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+}
+.lightbox__contenido{
+    position: relative;
+    display: flex;
+    align-items: stretch;
+    width: 90%;
+    max-width: 1000px;
+    max-height: 90dvh;
+    overflow-y: auto;
+    background-color: var(--blanco);
+    color: var(--negro);
+    border-radius: 1rem;
+}
+.lightbox--visible{
+    opacity: 1;
+    visibility: visible;
+}
+.lightbox__cerrar{
+    position: absolute;
+    top: 1rem;
+    right: 1.5rem;
+    z-index: 2;
+    background: none;
+    border: none;
+    font-size: 2rem;
+    cursor: pointer;
+    color: var(--negro);
+    transition: color 0.3s;
+}
+.lightbox__cerrar:hover{
+    color: var(--rosa);
+}
+.lightbox__imagen{
+    width: 50%;
+    flex-shrink: 0;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+/* información del plato*/
+.lightbox__informacion{
+    flex: 1;
+    min-width: 0;
+    padding: clamp(2rem, 3vw, 3.5rem);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: clamp(1rem, 1.2vw, 1.5rem);
+}
+
+.lightbox__categoria{
+    font-family: var(--texto);
+    font-size: clamp(0.7rem, 0.85vw, 0.9rem);
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--rosa);
+}
+
+.lightbox__titulo{
+    font-family: var(--titulos-principal);
+    font-size: clamp(2rem, 2.8vw, 3.2rem);
+    font-weight: 700;
+    line-height: 1.15;
+    color: var(--negro);
+    margin: 0;
+}
+
+.lightbox__descripcion{
+    font-family: var(--texto);
+    font-size: clamp(0.85rem, 1vw, 1.05rem);
+    line-height: 1.7;
+    color: #666;
+    margin: 0;
+}
+
+/* informacion de los ingredientes*/
+.lightbox__ingredientes{
+    padding: 1.5rem 0;
+    border-top: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+}
+.lightbox__ingredientes h3{
+    font-family: var(--texto);
+    font-size: clamp(0.85rem, 1vw, 1rem);
+    font-weight: 700;
+    margin-bottom: 0.8rem;
+}
+.lightbox__ingredientes p{
+    font-family: var(--texto);
+    font-size: clamp(0.8rem, 0.9vw, 0.95rem);
+    line-height: 1.6;
+    color: #666;
+}
+.lightbox__reserva{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+.lightbox__precio{
+    font-family: var(--texto);
+    font-size: clamp(1.1rem, 1.5vw, 1.5rem);
+    font-weight: 800;
+}
+.lightbox__boton{
+    background-color: var(--amarillo);
+    color: var(--negro);
+    padding: 1rem 1.5rem;
+    border-radius: 50px;
+    text-decoration: none;
+    font-family: var(--texto);
+    font-weight: 800;
+    font-size: clamp(0.75rem, 0.9vw, 0.9rem);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.lightbox__boton:hover{
+    transform: translateY(-4px);
+    box-shadow: 5px 7px 0 var(--rosa);
+}
+.lightbox__aviso{
+    font-family: var(--texto);
+    font-size: clamp(0.65rem, 0.8vw, 0.8rem);
+    line-height: 1.5;
+    color: #777;
+}
+
 @media (max-width: 1366px) {
     .bocado {
         height: auto;
@@ -441,6 +627,38 @@
     .btn__mesa {
         flex-shrink: 0;
     }
+
+     /* LIGHTBOX */
+
+    .lightbox__contenido{
+        width: 85%;
+        max-width: 850px;
+    }
+    .lightbox__imagen{
+        width: 45%;
+    }
+    .lightbox__informacion{
+        padding: clamp(1.5rem, 3vw, 2.5rem);
+        gap: clamp(0.8rem, 1.2vw, 1.2rem);
+    }
+    .lightbox__categoria{
+        font-size: clamp(0.65rem, 0.9vw, 0.8rem);
+    }
+    .lightbox__titulo{
+        font-size: clamp(1.5rem, 3vw, 2.5rem);
+    }
+    .lightbox__descripcion{
+        font-size: clamp(0.8rem, 1.1vw, 0.95rem);
+    }
+    .lightbox__cerrar{
+        top: 0.8rem;
+        right: 1rem;
+        font-size: 1.6rem;
+    }
+
+    .paginacion{
+        grid-column: 1 / -1;
+    }
 }
 
 @media (max-width: 800px) {
@@ -540,4 +758,34 @@
         font-size: 0.85rem;
         overflow-wrap: anywhere
     }
+
+      /* LIGHTBOX */
+
+    .lightbox__contenido{
+        flex-direction: column;
+        width: 90%;
+        max-width: 500px;
+    }
+    .lightbox__imagen{
+        width: 100%;
+        height: clamp(10rem, 45vw, 18rem);
+    }
+    .lightbox__informacion{
+        padding: clamp(1.2rem, 4vw, 2rem);
+    }
+    .lightbox__reserva{
+        gap: 0.8rem;
+        flex-wrap: wrap;
+    }
+    .lightbox__cerrar{
+        width: 2.5rem;
+        height: 2.5rem;
+        background-color: var(--blanco);
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 1.5rem;
+    }
 }
+

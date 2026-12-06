@@ -4,10 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>La carta</title>
-    <link rel="stylesheet" href="css/carta.css">
+    <link rel="stylesheet" href="css/titulos-generales.css">
     <link rel="stylesheet" href="css/header.css">
     <link rel="stylesheet" href="css/footer.css">
-    <link rel="stylesheet" href="css/titulos-generales.css">
+    <link rel="stylesheet" href="css/carta.css">
     <!-- Google Fonts  -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,6 +18,8 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
     <script defer src="js/menu.js"> </script>
+    <script defer src="js/laCarta.js"></script>
+    <script defer src="js/lightbox.js"> </script>
 </head>
 <body>
     <header>
@@ -134,7 +136,13 @@
                             <hr class="linea">
                             <div class="plato">
                                 <div class="valoracion"><img src="img/estrella-valoracion.svg"><h4>4.8</h4></div>
-                                <div class="ver-plato">Ver plato</div>
+                                <div class="ver-plato" href="#" 
+                                data-titulo="Pollo K-pop"
+                                data-categoria="Asiática,Principales"
+                                data-descripcion="Bocados de pollo crujiente con salsa coreana y sésamo."
+                                data-ingredientes="Pollo, salsa coreana, sésamo y cebolleta."
+                                data-precio="11,90€"
+                                data-imagen="img/cartaUno.webp"> Ver plato</div>
                             </div>
                     </div>
 
@@ -259,8 +267,61 @@
                                 <div class="ver-plato">Ver plato</div>
                             </div>
                     </div>
-                
                 </div>
+
+                <div class="contenido__tarjetas--fila">
+                    <div class="contenido__tarjetas__contorno">
+                        <div class="contenido__tarjetasDiez contenido-imagen"></div> 
+                            <div class="contenido-caracteristicas"><h3>Asiática - Vegano - Principales</h3></div> 
+                            <div class="contenido-nombre"><h1>Noodles sin fronteras</h1></div> 
+                            <div class="contenido-informacion">
+                                <div class="contenido-descripcion"><p>Noodles salteados con verduras crujientes, salsa de soja y sésamo.</p></div>
+                                <div class="contenido-precio"><h4>13,00€</h4></div>
+                            </div>
+                            <hr class="linea">
+                            <div class="plato">
+                                <div class="valoracion"><img src="img/estrella-valoracion.svg"><h4>4.8</h4></div>
+                                <div class="ver-plato">Ver plato</div>
+                            </div> 
+                    </div>
+
+                    <div class="contenido__tarjetas__contorno">
+                        <div class="contenido__tarjetasOnce contenido-imagen"></div> 
+                        <div class="contenido-caracteristicas"><h3>Española - Para compartir - Entrantes</h3></div> 
+                            <div class="contenido-nombre"><h1>Croquetas de puro vicio</h1></div> 
+                            <div class="contenido-informacion">
+                                <div class="contenido-descripcion"><p>Croquetas caseras de jamón ibérico, cremosas por dentro y crujientes por fuera.</p></div>
+                                <div class="contenido-precio"><h4>9,50€</h4></div>
+                            </div>
+                            <hr class="linea">
+                            <div class="plato">
+                                <div class="valoracion"><img src="img/estrella-valoracion.svg"><h4>4.85</h4></div>
+                                <div class="ver-plato">Ver plato</div>
+                            </div>
+                    </div>
+
+                    <div class="contenido__tarjetas__contorno">
+                        <div class="contenido__tarjetasDoce contenido-imagen"></div> 
+                        <div class="contenido-caracteristicas"><h3>Italiana - Vegetariano - Principales</h3></div> 
+                            <div class="contenido-nombre"><h1>Pizza ¡Qué verdura!</h1></div> 
+                            <div class="contenido-informacion">
+                                <div class="contenido-descripcion"><p>Pizza artesanal con mozzarella, verduras asadas, champiñones y un toque de albahaca fresca.</p></div>
+                                <div class="contenido-precio"><h4>14,50€</h4></div>
+                            </div>
+                            <hr class="linea">
+                            <div class="plato">
+                                <div class="valoracion"><img src="img/estrella-valoracion.svg"><h4>4.6</h4></div>
+                                <div class="ver-plato">Ver plato</div>
+                            </div>
+                    </div>
+                </div>
+
+                <!-- PAGINACION -->
+                <div class="paginacion">
+                    <button class="paginacion__numero activo">1</button>
+                    <button class="paginacion__numero">2</button>
+                </div>
+
             </section>
         </section>
 
@@ -340,5 +401,36 @@
         </div>
 
     </footer>
+
+
+    <!-- AQUI VA EL HTML DEL LIGHTBOX-->
+     <div class="lightbox">
+
+        <div class="lightbox__contenido">
+
+            <button class="lightbox__cerrar" aria-label="Cerrar"> X </button>
+
+            <div class="lightbox__imagen"> </div>
+
+            <div class="lightbox__informacion">
+                <span class="lightbox__categoria"></span>
+                <h2 class="lightbox__titulo"></h2>
+                <p class="lightbox__descripcion"></p>
+                <div class="lightbox__ingredientes">
+                    <h3>Ingredientes principales</h3>
+                    <p></p>
+                </div>
+
+                <div class="lightbox__reserva">
+                    <span class="lightbox__precio"></span>
+                    <a href="reserva.html" class="lightbox__boton">Ven a probarlo </a>
+                </div>
+
+                <p class="lightbox__aviso"> Consulta al equipo sobre alérgenos antes de realizar tu pedido. </p>
+            </div>
+
+        </div>
+    </div>
+
 </body>
 </html>
