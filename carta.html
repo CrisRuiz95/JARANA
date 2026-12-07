@@ -84,36 +84,36 @@
                         <input type="search" placeholder="Busca un plato, ingrediente..." aria-label="Buscar platos">
                     </div>
 
-                    <select class="desplegable" aria-label="Cocinas">
-                        <option>Todas las cocinas</option>
-                        <option>Mexicana</option>
-                        <option>Asiática</option>
-                        <option>Americana</option>
-                        <option>Italiana</option>
-                        <option>Española</option>
+                    <select class="desplegable filtro-cocinas" aria-label="Cocinas">
+                        <option  value="todos">Todas las cocinas</option>
+                        <option value="mexicana">Mexicana</option>
+                        <option value="asiatica">Asiática</option>
+                        <option value="americana">Americana</option>
+                        <option value="italiana">Italiana</option>
+                        <option value="espanola">Española</option>
                     </select>
 
-                    <select class="desplegable" aria-label="Categorías">
-                        <option>Todas las categorías</option>
-                        <option>Para empezar</option>
-                        <option>Platos principales</option>
-                        <option>Vegetariano</option>
-                        <option>Vegano</option>
-                        <option>Algo Dulce</option>
-                        <option>Bebidas</option>
+                    <select class="desplegable filtro-categorias" aria-label="Categorías">
+                        <option  value="todos">Todas las categorías</option>
+                        <option value="entrantes">Para empezar</option>
+                        <option value="principales">Platos principales</option>
+                        <option value="vegetariano">Vegetariano</option>
+                        <option value="vegano">Vegano</option>
+                        <option value="postres">Algo Dulce</option>
+                        <option value="bebidas">Bebidas</option>
                     </select>
                 </div>
             </div>
 
             <div class="complementario">
                 <div class="categorias">
-                    <button class="btn-categoria activo">Todo el menú</button>
-                    <button class="btn-categoria">Para empezar</button>
-                    <button class="btn-categoria">Platos principales</button>
-                    <button class="btn-categoria">Vegetariano</button>
-                    <button class="btn-categoria">Vegano</button>
-                    <button class="btn-categoria">Algo dulce</button>
-                    <button class="btn-categoria">Bebidas</button>
+                    <button class="btn-categoria activo"  value="todos">Todo el menú</button>
+                    <button class="btn-categoria" value="entrantes">Para empezar</button>
+                    <button class="btn-categoria" value="principales">Platos principales</button>
+                    <button class="btn-categoria" value="vegetariano">Vegetariano</button>
+                    <button class="btn-categoria" value="vegano">Vegano</button>
+                    <button class="btn-categoria" value="postres">Algo dulce</button>
+                    <button class="btn-categoria" value="bebidas">Bebidas</button>
                 </div>
 
                 <div class="alergenos">
@@ -124,8 +124,10 @@
 
             <section class="platos-carta">
                 <div class="contenido__tarjetas">
-                    <div class="contenido__tarjetas--fila">
-                    <div class="contenido__tarjetas__contorno">
+                    <div class="contenido__tarjetas__contorno"
+                    data-cocina="asiatica"
+                    data-categoria="principales"
+                    >
                         <div class="contenido__tarjetasUno contenido-imagen"></div> 
                             <div class="contenido-caracteristicas"><h3>Asiática - Principales</h3></div> 
                             <div class="contenido-nombre"><h1>Pollo K-pop</h1></div> 
@@ -146,7 +148,10 @@
                             </div>
                     </div>
 
-                    <div class="contenido__tarjetas__contorno">
+                    <div class="contenido__tarjetas__contorno"
+                        data-cocina="italiana"
+                        data-categoria="vegetariano,principales"
+                        >
                         <div class="contenido__tarjetasDos contenido-imagen"></div> 
                         <div class="contenido-caracteristicas"><h3>Italia - vegetariano - Principales</h3></div> 
                             <div class="contenido-nombre"><h1>Burrata Bella</h1></div> 
@@ -161,7 +166,10 @@
                             </div>
                     </div>
 
-                    <div class="contenido__tarjetas__contorno">
+                    <div class="contenido__tarjetas__contorno"
+                    data-cocina="asiatica"
+                    data-categoria="entrantes"
+                    >
                         <div class="contenido__tarjetasTres contenido-imagen"></div> 
                         <div class="contenido-caracteristicas"><h3>JApon - Entrantes</h3></div> 
                             <div class="contenido-nombre"><h1>Gambas crujientes</h1></div> 
@@ -175,9 +183,12 @@
                                 <div class="ver-plato">Ver plato</div>
                             </div> 
                     </div>
-                </div>
-                <div class="contenido__tarjetas--fila">
-                    <div class="contenido__tarjetas__contorno">
+                
+                
+                    <div class="contenido__tarjetas__contorno"
+                        data-cocina=""
+                        data-categoria="entrantes"
+                        >
                         <div class="contenido__tarjetasCuatro contenido-imagen"></div> 
                             <div class="contenido-caracteristicas"><h3>Para compartir - Entrantes</h3></div> 
                             <div class="contenido-nombre"><h1>Patatas sin control</h1></div> 
@@ -192,7 +203,10 @@
                             </div>
                     </div>
 
-                    <div class="contenido__tarjetas__contorno">
+                    <div class="contenido__tarjetas__contorno"
+                    data-cocina="mexicana"
+                    data-categoria="entrantes"
+                    >
                         <div class="contenido__tarjetasCinco contenido-imagen"></div> 
                         <div class="contenido-caracteristicas"><h3>Para compartir - México - Entrantes</h3></div> 
                             <div class="contenido-nombre"><h1>Nachos locos</h1></div> 
@@ -207,7 +221,10 @@
                             </div> 
                     </div>
 
-                    <div class="contenido__tarjetas__contorno">
+                    <div class="contenido__tarjetas__contorno"
+                    data-cocina=""
+                    data-categoria="postres"
+                    >
                         <div class="contenido__tarjetasSeis contenido-imagen"></div> 
                         <div class="contenido-caracteristicas"><h3>Dulce -  Postres</h3></div> 
                             <div class="contenido-nombre"><h1>Brownie Explosivo</h1></div> 
@@ -221,9 +238,12 @@
                                 <div class="ver-plato">Ver plato</div>
                             </div>
                     </div>
-                </div>
-                <div class="contenido__tarjetas--fila">
-                    <div class="contenido__tarjetas__contorno">
+                
+            
+                    <div class="contenido__tarjetas__contorno"
+                        data-cocina=""
+                        data-categoria="bebidas"
+                        >
                         <div class="contenido__tarjetasSiete contenido-imagen"></div> 
                             <div class="contenido-caracteristicas"><h3>Dulce - bebidas</h3></div> 
                             <div class="contenido-nombre"><h1>blood ¡Boom!</h1></div> 
@@ -238,7 +258,10 @@
                             </div> 
                     </div>
 
-                    <div class="contenido__tarjetas__contorno">
+                    <div class="contenido__tarjetas__contorno"
+                        data-cocina="americana"
+                        data-categoria="principales"
+                        >
                         <div class="contenido__tarjetasOcho contenido-imagen"></div> 
                         <div class="contenido-caracteristicas"><h3>Americano- Principal</h3></div> 
                             <div class="contenido-nombre"><h1>La jaranera </h1></div> 
@@ -253,7 +276,10 @@
                             </div>
                     </div>
 
-                    <div class="contenido__tarjetas__contorno">
+                    <div class="contenido__tarjetas__contorno"
+                    data-cocina=""
+                    data-categoria="bebidas"
+                    >
                         <div class="contenido__tarjetasNueve contenido-imagen"></div> 
                         <div class="contenido-caracteristicas"><h3>Dulce - bebidas</h3></div> 
                             <div class="contenido-nombre"><h1>Tropical desatado</h1></div> 
@@ -267,10 +293,13 @@
                                 <div class="ver-plato">Ver plato</div>
                             </div>
                     </div>
-                </div>
+               
 
-                <div class="contenido__tarjetas--fila">
-                    <div class="contenido__tarjetas__contorno">
+        
+                    <div class="contenido__tarjetas__contorno"
+                    data-cocina="asiatica"
+                    data-categoria="vegano,principales"
+                    >
                         <div class="contenido__tarjetasDiez contenido-imagen"></div> 
                             <div class="contenido-caracteristicas"><h3>Asiática - Vegano - Principales</h3></div> 
                             <div class="contenido-nombre"><h1>Noodles sin fronteras</h1></div> 
@@ -285,7 +314,10 @@
                             </div> 
                     </div>
 
-                    <div class="contenido__tarjetas__contorno">
+                    <div class="contenido__tarjetas__contorno"
+                    data-cocina="espanola"
+                    data-categoria="entrantes"
+                    >
                         <div class="contenido__tarjetasOnce contenido-imagen"></div> 
                         <div class="contenido-caracteristicas"><h3>Española - Para compartir - Entrantes</h3></div> 
                             <div class="contenido-nombre"><h1>Croquetas de puro vicio</h1></div> 
@@ -300,7 +332,10 @@
                             </div>
                     </div>
 
-                    <div class="contenido__tarjetas__contorno">
+                    <div class="contenido__tarjetas__contorno"
+                    data-cocina="italiana"
+                    data-categoria="vegetariano,principales"
+                    >
                         <div class="contenido__tarjetasDoce contenido-imagen"></div> 
                         <div class="contenido-caracteristicas"><h3>Italiana - Vegetariano - Principales</h3></div> 
                             <div class="contenido-nombre"><h1>Pizza ¡Qué verdura!</h1></div> 
@@ -314,8 +349,11 @@
                                 <div class="ver-plato">Ver plato</div>
                             </div>
                     </div>
-                </div>
-
+                
+                    <div class="sin-resultados oculto">
+                        <img src="img/sin_resultados.webp" alt="¡Aquí no hay JARANA! No hemos encontrado platos que coincidan con tu búsqueda. Prueba con otros filtros.">
+                    </div>
+                    
                 <!-- PAGINACION -->
                 <div class="paginacion">
                     <button class="paginacion__numero activo">1</button>
