@@ -18,3 +18,18 @@ El acordeón de las FAQs lo he diseñado pero no programado porque me esperaré 
 He creado la página del blog pero no la de los artículos ya que como necesitamos saber más JS o JSON no he implementado en esta PEC, con el fin de hacerlo conjuntamente cuando veamos como se hace con más tiempo y detenimiento.
 
 He usado una aplicación llamada ResponsivelyApp para comprobar el responsive en diferentes dispositivos 3 tablets(iPad, iPad PRO, iPad Air), 3 escritorios (MacBrook PRO, 1920, 2k) y 4 moviles diferentes (iPhone 12 PRO, pixel 7, pixel 4, pixel 3).
+
+
+/******************* JAVASCRIPT  *********************************/
+
+El código JS de cada cosa que hemos ido añadiendo lo hemos ido explicando en cada uno de ellos dentro del trabajo.
+
+Hemos quitado en el HTML el div de contenido__tarjetas--fila y sustituido por un grid en el contenido__tarjetas (nos hemos dado cuenta que era innecesario y a la hora de hacer la búsqueda nos salía las tarjetas descolocadas, por lo que hemos indagado más y lo hemos ido modificando en función del código y del diseño)
+
+En el apartado de filtros hemos programado cada cosa por separado con nuestros conocimientos pero a la hora de juntarlo hemos recurrido a la IA para aprender o mejorar nuestro código. De todas formas hemos estado detallando como funciona el código en el JS. También en la paginación y en algún otro detalle hemos echado la vista a otros trabajos que teníamos ya diseñados para saber como empezar.
+
+Hemos incorporado también una imagen cuando no hay resultados en los filtros para avisar al usuario que no es un error con los filtros sino que no hay filtros que coincidan con lo que buscan.
+
+Hemos validado con JS el formulario de "contacto", para practicar lo que dimos en clase y avanzar un poco en lo que concierne al conocimiento de los formularios.
+
+El blog no lo hemos implementado por falta de tiempo y que me tengo que informar un poco más sobre como hacerlo con el fin de no meter todo el código con IA. Lo añadiremos en la entrega final, porque considero que con el JS que he añadido ya con la paginación, los filtros, el acordeón, la validación del formulario, el lightbox y el menú para esta entrega es suficiente para evaluar.
