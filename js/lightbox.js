@@ -26,6 +26,7 @@ platos.forEach(plato => {
         ingredientes.innerText = plato.dataset.ingredientes;
         precio.innerText = plato.dataset.precio;
 
+        //Para hacer el lightbox visible con sus propiedades
         lightbox.classList.add("lightbox--visible");
         document.body.classList.add("lightbox-abierto");
 
