@@ -17,6 +17,7 @@
     <!-- ICONOS -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
     <script defer src="js/menu.js"> </script>
+    <script defer src="js/validarContacto.js"> </script>
     <script defer src="js/acordeon.js"> </script>
 </head>
 <body>
@@ -122,17 +123,19 @@
 
     <!-- FORMULARIO DE CONTACTO -->
 
-    <form class="formulario" method="post">
+    <form class="formulario" method="post" novalidate>
 
         <div class="formulario__fila">
             <div class="formulario__campo">
                 <label for="nombre">Nombre*</label>
                 <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+                <p class="errorNombre"></p>
             </div>
 
             <div class="formulario__campo">
                 <label for="correo">Correo electrónico*</label>
                 <input type="email" id="correo" name="correo" placeholder="Tu correo" required>
+                <p class="errorEmail"></p>
             </div>
         </div>
 
@@ -147,11 +150,13 @@
                 <option value="trabajo">Trabaja con nosotros</option>
                 <option value="otros">Otros motivos</option>
             </select>
+            <p class="errorMotivo"></p>
         </div>
 
         <div class="formulario__campo">
             <label for="mensaje">Tu mensaje*</label>
             <textarea id="mensaje" name="mensaje"placeholder="Cuéntanos..." rows="6" required></textarea>
+            <p class="errorMensaje"></p>
         </div>
 
         <div class="formulario__privacidad">
@@ -161,6 +166,8 @@
                 Acepto la información de privacidad para gestionar el mensaje.
             </label>
         </div>
+
+        <p class="errorPrivacidad"></p>
 
         <button type="submit" class="formulario__boton">Enviar mensaje</button>
 

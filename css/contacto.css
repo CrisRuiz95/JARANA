@@ -192,6 +192,27 @@
     transform: translateY(-4px);
     box-shadow: 5px 7px 0 var(--rosa);
 }
+
+/* Validar formulario */
+.errorNombre, .errorEmail, .errorMotivo, .errorMensaje, .errorPrivacidad{
+    display: none;
+    color: red;
+    font-size: 0.85rem;
+    margin-top: 0.5rem;
+}
+.errorNombre.visible, .errorEmail.visible, .errorMotivo.visible, .errorMensaje.visible, .errorPrivacidad.visible{
+    display: block;
+}
+.formulario__campo input.invalido, .formulario__campo select.invalido, .formulario__campo textarea.invalido{
+    border: 2px solid red;
+}
+.formulario__privacidad input.invalido{
+    outline: 2px solid red;
+}
+.errorPrivacidad{
+    margin-top: -1rem;
+}
+
 /* MAPA*/
 .mapa{
     width: 100%;
