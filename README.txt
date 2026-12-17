@@ -33,3 +33,13 @@ Hemos incorporado también una imagen cuando no hay resultados en los filtros pa
 Hemos validado con JS el formulario de "contacto", para practicar lo que dimos en clase y avanzar un poco en lo que concierne al conocimiento de los formularios.
 
 El blog no lo hemos implementado por falta de tiempo y que me tengo que informar un poco más sobre como hacerlo con el fin de no meter todo el código con IA. Lo añadiremos en la entrega final, porque considero que con el JS que he añadido ya con la paginación, los filtros, el acordeón, la validación del formulario, el lightbox y el menú para esta entrega es suficiente para evaluar.
+
+
+/********************* ULTIMA ENTREGA  *****************************************/
+Las migas de pan lo hemos consultado con chatgpt en cuesión de ver como se hacia la estructura.
+
+En el blog hemos cambiado más la anchura de lo que podría ocupar el texto respecto al diseño. 
+
+Hemos añadido al contacto el footer que se nos pasó la otra vez
+
+LKa construcción del blog y del contenido dinámico de este, lo hemos ido detallando en la memoria para más aclaración.
