@@ -73,7 +73,7 @@ function crearTarjeta(articulo){
 
 
 /************** Realizamos una petición al servidor para obtener los artículos del blog ***************/
-fetch("/articulos")
+fetch("https://backend-jarana.vercel.app/articulos")
 .then(respuesta => respuesta.json())
 .then(articulos => {
 

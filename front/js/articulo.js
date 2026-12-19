@@ -51,7 +51,7 @@ function crearRelacionado(articulo){
 
 
 /*******************Realizamos una petición al servidor para obtener un artículo concreto *******************/
-fetch(`/articulos/${id}`)
+fetch(`https://backend-jarana.vercel.app/articulos/${id}`)
 .then(respuesta => respuesta.json())
 .then(articulo => {
 
@@ -97,7 +97,7 @@ fetch(`/articulos/${id}`)
 
 
 /*************** Realizamos una petición para obtener los artículos relacionados **************/
-fetch("/articulos")
+fetch("https://backend-jarana.vercel.app/articulos")
 .then(respuesta => respuesta.json())
 .then(articulos => {
 
